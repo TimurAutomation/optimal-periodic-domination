@@ -6,7 +6,7 @@ Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
 ## Abstract
 
-We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.
+We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently, their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.
 
 ## Main results
 
@@ -18,7 +18,7 @@ Let $D$ be a finite directed multigraph with distinguished edges,
 a fixed initial vertex, a fixed accepting set, and integral edge
 weights. For length $n$, let $m(n)$ be the minimum weight of
 an accepting walk, taking $+\infty$ if none exists.
-Then there are effective $N,p$ such that on every residue modulo
+Then one can effectively compute $N,p$ such that on every residue modulo
 $p$, the sufficiently long lengths are either all infeasible or
 $m(n)=\lambda_r n+\beta_r$ for rational $\lambda_r,\beta_r$.
 The language of accepting edge-words attaining their length's minimum
@@ -69,7 +69,7 @@ a_{n+4}=2a_{n+3}-a_{n+2}+a_{n+1}-a_n\quad(n\ge11)
 $$
 
 
-follows. In particular the growth is $\Theta(\rho^h)$, where
+follows. In particular, the growth is $\Theta(\rho^h)$, where
 $\rho>1$ is the real root of $\rho^3-\rho^2-1=0$.
 
 For independent domination the all-length series is
@@ -93,7 +93,7 @@ j(n)=\lambda_i n+a_i(n\bmod p).
 $$
 
 
-In particular the defects $g(n)-2B_n$ and $j(n)-2B_n$ have a single affine slope each and bounded periodic remainders. The difference $j(n)-g(n)$ is eventually bounded periodic if $\lambda_i=\lambda_g$, and otherwise grows linearly with bounded periodic fluctuation. The set of $n$ giving equality is effectively ultimately periodic, finite in the positive-slope case. All finite exceptions are computable.
+In particular, the defects $g(n)-2B_n$ and $j(n)-2B_n$ have a single affine slope each and bounded periodic remainders. The difference $j(n)-g(n)$ is eventually bounded periodic if $\lambda_i=\lambda_g$, and otherwise grows linearly with bounded periodic fluctuation. The set of $n$ giving equality is effectively ultimately periodic, finite in the positive-slope case. All finite exceptions are computable.
 
 The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Article.en.pdf). The all-parameter classification remains open beyond the stated results.
 
