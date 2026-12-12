@@ -1,0 +1,271 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{3em}
+\title{Optimal Domination in Periodically Perforated Graphs}
+\author{Timur Bakhodirkhodzhaev\\\small\href{https://orcid.org/0009-0009-0068-8582}{ORCID: 0009-0009-0068-8582}}
+\date{Revised 12 December 2026\\\small\href{https://doi.org/10.5281/zenodo.25116636}{DOI: 10.5281/zenodo.25116636}}
+\hypersetup{pdftitle={Optimal Domination in Periodically Perforated Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.
+\end{abstract}
+\noindent\textbf{Keywords:} domination, independent domination, regular language, rational generating function, periodic mask.\\
+\textbf{MSC2020:} 05C69, 05A15, 68Q45.
+
+\section{Introduction and geometry}
+For a finite simple graph \(G\), a dominating set meets every closed neighborhood. An independent dominating set is also independent. Their minimum cardinalities are denoted by \(\gamma(G)\) and \(i(G)\). In particular \(\gamma(G)\le i(G)\). We count minimum-cardinality sets, not inclusion-minimal sets.
+
+A finite coarse mask \(H\) is a subset of a rectangular integer grid. Each retained cell \((x,y)\) represents the eight vertices \((3x+a,3y+b)\), \(0\le a,b\le2\), excluding \(a=b=1\). Edges join fine vertices at Manhattan distance one. A framed mask retains every coarse cell on the outer rectangular boundary. The full rectangular mask of width \(w\) and height \(h\) gives the perforated strip considered below.
+
+The earlier work \cite{block} establishes finite-mask row transfer and several exact rectangle and gap results. The fixed-corner Hall matching reduction in \cite{recursive} concerns finite-mask cardinalities. Neither result alone gives an all-length optimum-count language. Related enumeration of minimum dominating sets on ordinary grids is developed in \cite{su}; the polynomial splitting method of \cite{kotek} concerns finite graph separators. Our contribution is the combination of length-specific optimal-word recognition, count-preserving perforated-strip transfer, and a bounded-edit argument for periodic interiors. We do not claim priority for standard regular-language or Perron--Frobenius ingredients.
+
+\section{Regular languages of optimal strip configurations}
+\label{sec:optimal-strip-languages}
+
+The row transfer for a perforated grid is an exact algorithm for a
+specified finite mask. We next study the entire sequence of optimum
+counts at fixed coarse width as the strip height varies. For unary tropical weighted automata, the value-level normal form of Almagor et al.~\cite{unary} is closely related to the eventual affine minimum used here. That value representation does not by itself identify or count the minimizing edge-words. The method
+applies to ordinary and independent domination with the same
+geometry, but their edge sets and counts are kept separate.
+
+\begin{theorem}\label{thm:regular-optimal-language}
+Let \(D\) be a finite directed multigraph with distinguished edges,
+a fixed initial vertex, a fixed accepting set, and integral edge
+weights. For length \(n\), let \(m(n)\) be the minimum weight of
+an accepting walk, taking \(+\infty\) if none exists.
+Then there are effective \(N,p\) such that on every residue modulo
+\(p\), the sufficiently long lengths are either all infeasible or
+\(m(n)=\lambda_r n+\beta_r\) for rational \(\lambda_r,\beta_r\).
+The language of accepting edge-words attaining their length's minimum
+is effectively regular. Its count sequence has a rational generating
+function and an effective constant-coefficient recurrence.
+
+After a further effective refinement into residues, the count is
+eventually zero, eventually polynomial (including constant), or
+of order \(\Theta(j^{k-1}\rho^j)\) in the residue index \(j\),
+with algebraic \(\rho>1\) and positive integral \(k\) in the
+exponential case.
+\end{theorem}
+\begin{proof}
+Shift every edge weight by the same integer if necessary to make
+weights nonnegative; this does not change optimum words of a
+fixed length. The regular accepted edge-language has a semilinear
+image under the additive map taking a word to its length and weight.
+For completeness, this follows by state elimination: union and
+concatenation give finite unions and Minkowski sums of linear sets.
+For the star of a union of linear sets
+\(b_i+\sum_{v\in P_i}\mathbb N v\), take the zero vector and, for
+each nonempty set \(I\) of used components, the linear set with
+base \(\sum_{i\in I}b_i\) and periods
+\(\{b_i:i\in I\}\cup\bigcup_{i\in I}P_i\).
+Every used component has an occurrence to which all of its chosen
+periods can be assigned; the additional bases count extra occurrences.
+Thus this description is exact.
+
+In a linear set, discard zero generators. Each nonzero generator
+has positive length, since a positive-weight generator of zero
+length would give unbounded weight at a fixed length, impossible
+for a finite weighted graph. In an unbounded linear set choose a
+generator \((\ell_*,c_*)\) of minimum slope \(a/b=c_*/\ell_*\).
+On residues modulo \(\ell_*\), put an edge for each generator
+\((\ell_i,c_i)\) with length increment \(\ell_i\) and reduced
+cost \(bc_i-a\ell_i\ge0\). For each reachable residue choose a
+minimum-cost path from zero, and among ties a shortest-length
+representative. Every sufficiently large length in that residue
+can be obtained by this representative and copies of the
+zero-reduced-cost generator \((\ell_*,c_*)\). Conversely any
+representation costs at least that residue's minimum reduced cost.
+This gives attained affine minima on all eventually feasible
+residues of the linear set. Singletons contribute only finite
+exceptions. A common multiple of the chosen lengths refines all
+residues. On each refined residue the least of the finitely many
+eventual affine functions is eventually the function of least
+slope, breaking ties by intercept. Subtracting the uniform weight shift times the length recovers the original affine minima. This proves the first assertion.
+
+We now return to the original edge-words; the semilinear image
+is not used for counting. Fix an eventually feasible residue
+\(r\), with minimum \(an/b+\beta_r\). Lift the graph to track
+length modulo \(p\), retain accepting states of residue \(r\),
+and trim to reachable and coaccessible states. Give an edge
+reduced integral weight \(w'=bw-a\).
+A negative reduced-cost directed cycle in this trim could be
+pumped between a fixed accepting prefix and suffix. Its length
+is divisible by \(p\), and pumping would make the accepted reduced
+weight arbitrarily negative in the same residue, contradicting
+the eventual minimum \(b\beta_r\).
+Hence all shortest-path distances \(H(v)\) from the start exist;
+\(H(\mathrm{start})=0\). Replace each edge \(u\to v\) by its
+nonnegative reduced cost \(w'+H(u)-H(v)\).
+For a sufficiently long accepting walk ending at \(v\), optimality
+is exactly the condition that the sum of these costs equals
+\(b\beta_r-H(v)\). Track that sum with a bounded nonnegative
+integer counter up to the largest nonnegative accepting budget,
+rejecting overflow; track length with a counter saturated at
+\(N\). This is a finite automaton for the optimum words of
+the residue. The finite exceptional lengths are recognized
+separately. Residue branches are disjoint by length and every
+original edge ID remains distinct, so each optimal word is
+counted once. With the resulting nonnegative integral transition
+matrix \(M\), initial vector \(\alpha\) and final vector \(\beta\),
+\[
+ a_n=\alpha M^n\beta,\qquad
+ A(z)=\alpha(I-zM)^{-1}\beta.
+\]
+The generating function identity is a formal power series identity;
+Cayley--Hamilton gives a constant-coefficient recurrence.
+
+For growth refine residues by the least common multiple of cyclic
+strongly connected component periods. On each residue use the
+corresponding matrix power and trim using its actual initial and
+accepting vectors. Each cyclic component is primitive by the
+cyclic-class decomposition. Let \(\rho\) be the largest Perron
+root of a relevant cyclic component and let \(k\) be the maximum
+number of components of radius \(\rho\) on a start-to-accepting
+component chain. If there are no such cyclic components, counts
+are eventually zero. Otherwise \(\rho\ge1\). Perron--Frobenius
+bounds inside each primitive block, followed by convolution of
+the lengths spent in a chain, give the upper bound
+\(O(j^{k-1}\rho^j)\): smaller radii contribute summable geometric
+factors. For a chain with \(k\) maximal-radius components,
+fix connecting paths and distribute the remaining length among
+those primitive blocks with each length sufficiently large.
+There are \(\Theta(j^{k-1})\) distinct allocations and each
+contributes at least a constant times \(\rho^j\) walks.
+This proves the matching order.
+When \(\rho=1\), every relevant cyclic primitive integral component
+is a single vertex with one loop. Otherwise branching within
+an irreducible component gives two distinct closed walks that
+can be repeated to equal lengths, and then exponentially many
+walks; without branching the component is a directed cycle,
+and primitivity forces length one. Thus only factors
+\((1-z)^{-1}\) and finite acyclic contributions remain in the
+residue generating function. The coefficient is eventually a
+polynomial of degree \(k-1\).
+\end{proof}
+
+\begin{corollary}\label{cor:strip-optimal-counts}
+For each fixed coarse width \(w\ge1\), in both ordinary and independent
+domination of full perforated strips of height \(h\), the minimum-set
+count has an effective rational generating function, recurrence and
+residue growth classification. The same holds for fixed finite
+boundary rules and a fixed periodic interior, using their actual
+accepting conditions.
+\end{corollary}
+\begin{proof}
+A selected subset has a unique word of fine-row masks. The row
+transfer stores the previous selected mask and the pending
+undominated vertices in the previous row. Pending vertices must
+be selected in the next row; a hole cannot be selected.
+The next pending mask comprises current-row vertices not covered
+by the preceding selection, current selection or its horizontal
+neighbors. Independent mode adds the absence of vertical and
+horizontal selected adjacencies. Start with empty masks and
+require zero pending at the end. Every accepted word is exactly
+a dominating subset and every such subset gives one accepted word.
+Grouping three fine rows into a coarse step gives a finite
+multigraph, whose edges distinguish the actual three masks and
+whose additive weight is their cardinality. The theorem applies.
+A fixed boundary prefix or suffix is implemented by the corresponding
+finite labelled transitions with fixed length shifts.
+\end{proof}
+
+\paragraph{Exact width-four example.}
+For ordinary domination at coarse width four, with the empty strip
+convention \(a_0=1\), an exact generating function is
+\[
+ \frac{P(z)}{(1-z)(1-z-z^3)},
+\]
+where
+\begin{align*}
+P(z)={}&1+96z+781z^2-1847z^3+883z^4-898z^5\\
+ &+23712z^6-13774z^7-1368z^8-21380z^9\\
+ &-4692z^{10}-1368z^{11}-10z^{12}+264z^{13}+72z^{14}.
+\end{align*}
+The exact recurrence
+\[
+ a_{n+4}=2a_{n+3}-a_{n+2}+a_{n+1}-a_n\quad(n\ge11)
+\]
+follows. In particular the growth is \(\Theta(\rho^h)\), where
+\(\rho>1\) is the real root of \(\rho^3-\rho^2-1=0\).
+The proof is not interpolation of the scalar sequence. The
+full normalized cost vector on 15973 states repeats at heights
+6 and 7. Hence the tied optimal-edge relation repeats; the
+full count vector satisfies a verified annihilator
+\(z^4(z-1)^2(z^3-z^2-1)\) on every state. Applying the same
+transfer to this vector relation proves the recurrence for
+all later lengths. The scalar projection and exact polynomial
+division give the displayed reduced generating function.
+The independent verifier reconstructs original row masks,
+checks the full relation and rejects a mutated coefficient.
+
+For independent domination the analogous 1900-state computation
+gives
+\[
+ \frac{1+17z+142z^2-152z^3+12z^4-8z^5+3940z^6+656z^7}{1-z}.
+\]
+The eventual constant 4608 from height seven is the known
+width-four result; here the all-length rational function and
+uniform language method supply the extension rather than a new
+claim for that same stabilized count.
+
+The results classify each fixed width effectively, not by a
+closed width-only formula, and do not cover arbitrary
+length-dependent nonperiodic boundary data or growing width.
+The standard ingredients of regular languages and
+Perron--Frobenius theory are not themselves claimed as novel.
+
+
+\section{A common affine slope for repeated masks}
+Let \(H_n\) have fixed coarse width \(w\), a fixed finite prefix of rows, \(n\) repetitions of a fixed motif of \(\ell\ge1\) coarse rows, and a fixed finite suffix. Assume it is framed for every sufficiently large \(n\). Let \(B_n=bn+c\) be the number of retained cells, and write \(g(n)=\gamma(G(H_n))\) and \(j(n)=i(G(H_n))\).
+
+\begin{theorem}[Periodic defects and equality]\label{thm:periodic}
+There exist effective integers \(N,p\ge1\), rational numbers \(\lambda_g,\lambda_i\), and rational periodic functions \(a_g,a_i\) on \(\mathbb Z/p\mathbb Z\), such that for every \(n\ge N\),
+\[
+g(n)=\lambda_g n+a_g(n\bmod p),\qquad
+j(n)=\lambda_i n+a_i(n\bmod p).
+\]
+In particular the defects \(g(n)-2B_n\) and \(j(n)-2B_n\) have a single affine slope each and bounded periodic remainders. The difference \(j(n)-g(n)\) is eventually bounded periodic if \(\lambda_i=\lambda_g\), and otherwise grows linearly with bounded periodic fluctuation. The set of \(n\) giving equality is effectively ultimately periodic, finite in the positive-slope case. All finite exceptions are computable.
+\end{theorem}
+\begin{proof}
+Put \(W=3w\) and \(L=3\ell\). The transfer of Corollary~\ref{cor:strip-optimal-counts} applies to arbitrary retained fine-row masks. More explicitly, from state \((s,u)\), with preceding selected mask \(s\) and pending mask \(u\), choose the current selection \(C\subseteq R\), where \(R\) is the current vertex mask, requiring \(u\subseteq C\). The next pending mask is
+\[
+ R\setminus(s\cup C\cup N_{\rm hor}(C)),
+\]
+where \(N_{\rm hor}\) consists of positions at horizontal distance one. Independence requires \(C\cap s=\varnothing\) and no horizontal adjacency in \(C\). Empty initial masks and empty terminal pending mask exclude exterior or missing-vertex assistance. Each complete selection corresponds to exactly one row word.
+
+Compile the prefix and suffix into one labelled macro-edge each, retaining distinct row words, and each motif into one macro-edge. The repeat states are distinct from a new initial vertex and terminal sink; prefix and suffix connect only at their respective ends. Empty boundary words can be represented by zero-weight identity transitions between these distinct endpoints and the repeat states. Paths of length \(n+2\) now correspond exactly to selections on \(H_n\); the weight is cardinality. Theorem~\ref{thm:regular-optimal-language} gives eventual affine minima per residue (absorbing the fixed length shift). Every finite graph admits a dominating set and a maximal independent set, so no length is infeasible.
+
+It remains to show that slopes do not vary with residue. Suppose finite graphs \(G,H\) of maximum degree at most four have identical induced graphs after deleting exceptional sets \(X\subseteq V(G)\) and \(Y\subseteq V(H)\), via a fixed identification of the remaining vertices. Remove \(X\) from a minimum dominating or independent dominating set of \(G\). All common vertices other than former neighbors of \(X\) remain dominated in \(H\). Thus at most \(|Y|+4|X|\) vertices of \(H\) are initially undominated. In ordinary mode add all such vertices. In independent mode greedily extend the retained independent set to a maximal independent set; each added vertex was initially undominated, and maximality implies domination. In either mode, for the respective minimum \(f\),
+\[
+ f(H)\le f(G)+|Y|+4|X|.
+\]
+Interchanging \(G,H\) gives the reverse estimate.
+
+For consecutive masks identify the unchanged prefix of \(n\) repeats and the shifted suffix. The only modified induced adjacencies occur at the seam. In \(H_n\) discard the last old-prefix row and first suffix row when present, at most \(2W\) vertices. In \(H_{n+1}\) discard these two rows and the inserted motif, at most \((L+2)W\) vertices. After deleting them the common induced graphs are identical. Therefore
+\[
+ |f(n+1)-f(n)|\le (4L+10)W,\qquad f=g,j.
+\]
+If two successive eventual residues had unequal slopes, their successive difference would grow without bound along an infinite arithmetic progression. The displayed uniform estimate rules this out. Going around the residue cycle proves a common slope for each minimum. Take a common period for the two laws. Since \(j(n)\ge g(n)\), one has \(\lambda_i\ge\lambda_g\). If the inequality is strict the difference is eventually positive and linear up to bounded fluctuation. Otherwise it is determined by the finitely many periodic remainders. The effective thresholds and finite exceptional lengths follow from the finite-graph construction in the previous theorem.
+\end{proof}
+
+The framed-mask lower bound in \cite{block} gives nonnegative defects, hence \(\lambda_g,\lambda_i\ge 2b\). In the full rectangular families of fixed width at least three, the earlier constant-defect results give the bounded-gap branch. The connected width-eleven repeated family of \cite{block} has \(B_n=56n+22\), with \(g(n)\le116n+46\) and \(j(n)\ge117n+44-\lfloor n/2\rfloor\). Thus \(\lambda_i-\lambda_g\ge1/2\) in that family. The theorem upgrades the earlier unbounded-gap observation to a linear-growth classification; it does not determine the exact slopes.
+
+\section{Scope and reproducibility}
+The fixed-width statements are uniform effective constructions, not closed formulas for the growth class as a function of width. The periodic theorem requires a fixed motif and fixed boundary words, not arbitrary aperiodic masks or growing width. The previously published Hall criterion and Menger theorem are not repeated. The finite width-four computation depends on the full-state recurrence check, not just its printed coefficients. The accompanying reproducibility material contains the geometric verifier and its two finite vector-recurrence certificates. A separate exact polynomial check derives the displayed rational functions from the certified scalar projection. No full machine verification of the new composite article is claimed.
+
+This work was carried out with substantial assistance from GPT-6.2.
+\begin{thebibliography}{9}
+\bibitem{block} T. Bakhodirkhodzhaev, \emph{Domination and Enumeration in Perforated Block Grids}, 2026. \href{https://doi.org/10.5281/zenodo.24794960}{DOI}.
+\bibitem{recursive} T. Bakhodirkhodzhaev, \emph{Domination in Perforated and Recursive Graphs}, 2026. \href{https://doi.org/10.5281/zenodo.25027697}{DOI}.
+\bibitem{su} J. Su, J. Allagan, S. Gao, O. Malomo, W. Gao and E. Eyob, Dominion on Grids, \emph{Mathematics} 12 (2024), 3408. \href{https://doi.org/10.3390/math12213408}{DOI}.
+\bibitem{kotek} T. Kotek, J. Preen, F. Simon, P. Tittmann and M. Trinks, \emph{Recurrence relations and splitting formulas for the domination polynomial}, Electron. J. Combin. 19(3) (2012), P47. \href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i3p47}{Article}.
+\bibitem{unary} S. Almagor, I. Jecker, F. Mazowiecki, L. Orlikowski, D. Purser and H. Sinclair-Banks, Representing One Letter Weighted Automata over the Tropical Semiring, LIPIcs 391 (CONCUR 2026), 10:1--10:20. \href{https://doi.org/10.4230/LIPIcs.CONCUR.2026.10}{DOI}.
+\end{thebibliography}
+\end{document}

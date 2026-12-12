@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Please cite the paper using preferred-citation; cite the supporting code separately if used."
+type: software
+title: "Optimal Domination in Periodically Perforated Graphs — supporting code"
+authors:
+  - family-names: Bakhodirkhodzhaev
+    given-names: Timur
+    orcid: https://orcid.org/0009-0009-0068-8582
+version: "1"
+license: Apache-2.0
+keywords:
+  - "domination"
+  - "independent domination"
+  - "regular language"
+  - "rational generating function"
+  - "periodic mask"
+  - "graph theory"
+  - "perforated grids"
+  - "dominating sets"
+  - "minimum dominating sets"
+  - "enumeration"
+  - "finite automata"
+  - "weighted automata"
+  - "transfer matrix"
+  - "linear recurrence"
+  - "Perron-Frobenius theory"
+  - "eventual periodicity"
+  - "asymptotic growth"
+  - "fixed-width graphs"
+  - "Python"
+  - "NumPy"
+preferred-citation:
+  type: article
+  title: "Optimal Domination in Periodically Perforated Graphs"
+  authors:
+    - family-names: Bakhodirkhodzhaev
+      given-names: Timur
+      orcid: https://orcid.org/0009-0009-0068-8582
+  year: 2026
+  doi: 10.5281/zenodo.25116636
+  url: https://doi.org/10.5281/zenodo.25116636
