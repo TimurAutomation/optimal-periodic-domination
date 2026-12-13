@@ -144,7 +144,7 @@ The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25152206) cont
 
 ## Citation and rights
 
-The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116636). The mathematical statements and proof bodies remain unchanged. The manuscript adds explicit attribution of earlier enumeration, domination-polynomial methods and regular-language counting, with eight references instead of five. Typography, links and reader proof anchors are normalized. No new computation or formal acceptance is claimed.
+The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116636). The mathematical statements and proof bodies remain unchanged. The manuscript adds explicit attribution of earlier enumeration, domination-polynomial methods and regular-language counting, with eight references instead of five. Typography, links and reader proof anchors are normalized.
 
 See [CITATION.cff](CITATION.cff) (preferred paper citation and supporting software metadata) and [citation.bib](citation.bib). The article and original scientific material are CC BY 4.0; original supporting code is Apache-2.0, to the extent rights are held. See [LICENSING.md](LICENSING.md) and the full license texts in the proof archive.
 

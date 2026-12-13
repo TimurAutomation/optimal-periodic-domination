@@ -8,6 +8,6 @@ We show that for a finite integral-weighted directed multigraph the edge languag
 
 This work was carried out with substantial assistance from GPT-6.2.
 
-The mathematical statements and proof bodies remain unchanged. The manuscript adds explicit attribution of earlier enumeration, domination-polynomial methods and regular-language counting, with eight references instead of five. Typography, links and reader proof anchors are normalized. No new computation or formal acceptance is claimed.
+The mathematical statements and proof bodies remain unchanged. The manuscript adds explicit attribution of earlier enumeration, domination-polynomial methods and regular-language counting, with eight references instead of five. Typography, links and reader proof anchors are normalized.
 
 The [first edition](https://doi.org/10.5281/zenodo.25116636) remains available unchanged. The companion Proof-Material.zip is available with the article at [Zenodo](https://doi.org/10.5281/zenodo.25152206).
