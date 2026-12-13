@@ -1,7 +1,6 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
-\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage[margin=26mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
@@ -18,8 +17,9 @@
 \title{Optimal Domination in Periodically Perforated Graphs}
 \author{Timur Bakhodirkhodzhaev}
 \date{13 December 2026}
-\hypersetup{pdftitle={Optimal Domination in Periodically Perforated Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
+\hypersetup{pdftitle={Optimal Domination in Periodically Perforated Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfsubject={DOI: 10.5281/zenodo.25152206}}
 \DeclareMathSizes{11}{11}{8}{8}
+\DeclareMathSizes{12}{12}{9}{7}
 \renewenvironment{abstract}{%
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
 \fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
@@ -37,8 +37,11 @@
 \begin{abstract}
 We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently, their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.
 \end{abstract}
-\begingroup\let\footnotesize\small\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} domination, independent domination, regular language, rational generating function, periodic mask.\par
-\textbf{MSC2020:} 05C69, 05A15, 68Q45.}\endgroup
+\begingroup
+\begin{NoHyper}
+\renewcommand{\thefootnote}{}\footnotetext{\footnotesize\textbf{Keywords:} domination, independent domination, regular language, rational generating function, periodic mask.\\ \textbf{MSC2020:} 05C69 (primary), 05A15, 68Q45 (secondary).}
+\end{NoHyper}
+\endgroup
 
 \section{Introduction and geometry}
 For a finite simple graph \(G\), a dominating set meets every closed neighborhood. An independent dominating set is also independent. Their minimum cardinalities are denoted by \(\gamma(G)\) and \(i(G)\). In particular, \(\gamma(G)\le i(G)\). We count minimum-cardinality sets, not inclusion-minimal sets.
@@ -47,7 +50,6 @@ A finite coarse mask \(H\) is a subset of a rectangular integer grid. Each retai
 
 Bakhodirkhodzhaev~\cite{block} establishes finite-mask row transfer and exact rectangle and gap results; the earlier enumeration manuscript~\cite{countbaseline} establishes stabilization at narrow widths and the width-four independent count. The fixed-corner Hall matching reduction of Bakhodirkhodzhaev~\cite{recursive} concerns finite-mask cardinalities. Neither finite-mask method alone gives an all-length optimum-count language. Su et al.~\cite{su} study minimum dominating sets on ordinary grids. Mertens~\cite{mertens} computes domination polynomials on ordinary grids and related graph families: their lowest nonzero coefficient counts minimum dominating sets of a fixed graph, whereas the present problem concerns the count sequence as the strip length varies. Kotek et al.~\cite{kotek} give polynomial splitting formulas for finite graph separators. Our contribution is the combination of length-specific optimal-word recognition, count-preserving perforated-strip transfer, and a bounded-edit argument for periodic interiors. We do not claim priority for standard regular-language or Perron--Frobenius ingredients.
 
-\clearpage
 \section{Regular languages of optimal strip configurations}
 \label{sec:optimal-strip-languages}
 
@@ -172,6 +174,7 @@ residue generating function. The coefficient is eventually a
 polynomial of degree \(k-1\).
 \end{proof}
 
+\par\begingroup\dimen0=\pagegoal\advance\dimen0 by -\pagetotal\ifdim\dimen0<155pt\relax\newpage\fi\endgroup
 \begin{corollary}\label{cor:strip-optimal-counts}
 For each fixed coarse width \(w\ge1\), in both ordinary and independent
 domination of full perforated strips of height \(h\), the minimum-set
@@ -232,7 +235,7 @@ gives
 \[
  \frac{1+17z+142z^2-152z^3+12z^4-8z^5+3940z^6+656z^7}{1-z}.
 \]
-The eventual constant 4608 from height seven is the width-four result of Bakhodirkhodzhaev~\cite{countbaseline}; here the all-length rational function and
+The earlier width-four enumeration~\cite{countbaseline} established the eventual constant 4608 from height seven; here the all-length rational function and
 uniform language method supply the extension rather than a new
 claim for that same stabilized count.
 
@@ -281,6 +284,8 @@ The framed-mask lower bound in \cite{block} gives nonnegative defects, hence \(\
 \section{Scope and reproducibility}
 The fixed-width statements are uniform effective constructions, not closed formulas for the growth class as a function of width. The periodic theorem requires a fixed motif and fixed boundary words, not arbitrary aperiodic masks or growing width. The previously published Hall criterion and Menger theorem are not repeated. The finite width-four computation depends on the full-state recurrence check, not just its printed coefficients. The accompanying reproducibility material contains the geometric verifier and its two finite vector-recurrence certificates. A separate exact polynomial check derives the displayed rational functions from the certified scalar projection. No full machine verification of the new composite article is claimed.
 
+The accompanying software repository is cited in \cite{software}.
+
 This work was carried out with substantial assistance from GPT-6.2.
 \begin{thebibliography}{9}
 \bibitem{block} T. Bakhodirkhodzhaev, \emph{Domination and Enumeration in Perforated Block Grids}, 2026. \href{https://doi.org/10.5281/zenodo.24794960}{\underline{DOI}}.
@@ -291,5 +296,6 @@ This work was carried out with substantial assistance from GPT-6.2.
 \bibitem{countbaseline} T. Bakhodirkhodzhaev, \emph{Counting minimum dominating sets in perforated grids derived from the Sierpinski carpet graph}, version 1.1, 2026. \href{https://doi.org/10.5281/zenodo.24774415}{\underline{DOI}}.
 \bibitem{mertens} S. Mertens, \emph{Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph}, J. Integer Seq. 27 (2024). \href{https://arxiv.org/abs/2408.08053}{\underline{arXiv}}.
 \bibitem{regularcount} E. Carta-Gerardino and P. Babaali, \emph{Weighted Automata and Recurrence Equations for Regular Languages}, 2010. \href{https://arxiv.org/abs/1007.1045}{\underline{arXiv}}.
+\bibitem{software} T. Bakhodirkhodzhaev, \emph{Optimal periodic domination --- supporting software}, 2026. \href{https://github.com/TimurAutomation/optimal-periodic-domination}{\underline{GitHub}}.
 \end{thebibliography}
 \end{document}

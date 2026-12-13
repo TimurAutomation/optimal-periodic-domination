@@ -33,7 +33,7 @@ of order $\Theta(j^{k-1}\rho^j)$ in the residue index $j$,
 with algebraic $\rho>1$ and positive integral $k$ in the
 exponential case.
 
-[Statement and proof](Article.en.pdf#page=2).
+[Theorem 1 in the article](Article.en.pdf#page=2).
 
 #### Corollary 2 — Minimum-set enumeration in fixed-width strips
 
@@ -44,7 +44,7 @@ residue growth classification. The same holds for fixed finite
 boundary rules and a fixed periodic interior, using their actual
 accepting conditions.
 
-[Statement and proof](Article.en.pdf#page=3).
+[Corollary 2 in the article](Article.en.pdf#page=4).
 
 **Exact width-four example.** For ordinary domination at coarse width four, with the empty strip
 convention $a_0=1$, an exact generating function is
@@ -103,7 +103,7 @@ $$
 
 In particular, the defects $g(n)-2B_n$ and $j(n)-2B_n$ have a single affine slope each and bounded periodic remainders. The difference $j(n)-g(n)$ is eventually bounded periodic if $\lambda_i=\lambda_g$, and otherwise grows linearly with bounded periodic fluctuation. The set of $n$ giving equality is effectively ultimately periodic, finite in the positive-slope case. All finite exceptions are computable.
 
-[Statement and proof](Article.en.pdf#page=4).
+[Theorem 3 in the article](Article.en.pdf#page=5).
 
 The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Article.en.pdf). The all-parameter classification remains open beyond the stated results.
 
@@ -119,6 +119,8 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - E. Carta-Gerardino and P. Babaali, Weighted Automata and Recurrence Equations for Regular Languages, 2010. https://arxiv.org/abs/1007.1045
 
 **Keywords:** domination, independent domination, regular language, rational generating function, periodic mask.
+
+- T. Bakhodirkhodzhaev, Optimal periodic domination — supporting software, 2026. [GitHub](https://github.com/TimurAutomation/optimal-periodic-domination).
 
 ## Files
 
