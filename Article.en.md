@@ -10,9 +10,11 @@ We show that for a finite integral-weighted directed multigraph the edge languag
 
 A retained coarse cell represents the eight vertices of its $3\times3$ block excluding its center. Edges join fine vertices at Manhattan distance one. Write $\gamma(G)$ and $i(G)$ for minimum ordinary and independent domination cardinalities. Counts refer to minimum-cardinality sets, not inclusion-minimal sets.
 
-## Regular languages of optimal strip configurations
+## Main results
 
-### Theorem 1 — Effective optimal-word language
+### 1. Optimal-word languages and minimum-set enumeration
+
+#### Theorem 1 — Effective optimal-word language
 
 Let $D$ be a finite directed multigraph with distinguished edges,
 a fixed initial vertex, a fixed accepting set, and integral edge
@@ -33,7 +35,7 @@ exponential case.
 
 [Statement and proof](Article.en.pdf#page=2).
 
-### Corollary 2 — Minimum-set enumeration in fixed-width strips
+#### Corollary 2 — Minimum-set enumeration in fixed-width strips
 
 For each fixed coarse width $w\ge1$, in both ordinary and independent
 domination of full perforated strips of height $h$, the minimum-set
@@ -84,9 +86,9 @@ $$
 
 The eventual constant 4608 from height seven was already established in earlier work; the all-length generating function and the uniform language method are the extension.
 
-## Periodic masks, affine slopes and equality
+### 2. Periodic masks, affine slopes and equality
 
-### Theorem 3 — Periodic defects and equality
+#### Theorem 3 — Periodic defects and equality
 
 Let $H_n$ have fixed coarse width, a fixed finite prefix and suffix, and $n$ repetitions of a fixed motif of at least one coarse row. Assume it is framed for every sufficiently large $n$. Let $B_n=bn+c$ count its retained cells, and let $g(n)=\gamma(G(H_n))$, $j(n)=i(G(H_n))$.
 
@@ -115,6 +117,8 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - T. Bakhodirkhodzhaev, Counting minimum dominating sets in perforated grids derived from the Sierpinski carpet graph, version 1.1, 2026. https://doi.org/10.5281/zenodo.24774415
 - S. Mertens, Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph, J. Integer Seq. 27 (2024). https://arxiv.org/abs/2408.08053
 - E. Carta-Gerardino and P. Babaali, Weighted Automata and Recurrence Equations for Regular Languages, 2010. https://arxiv.org/abs/1007.1045
+
+**Keywords:** domination, independent domination, regular language, rational generating function, periodic mask.
 
 ## Files
 
