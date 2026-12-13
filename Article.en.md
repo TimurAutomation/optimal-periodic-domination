@@ -109,14 +109,14 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 
 ## References
 
-- T. Bakhodirkhodzhaev, Domination and Enumeration in Perforated Block Grids, 2026. https://doi.org/10.5281/zenodo.24794960
-- T. Bakhodirkhodzhaev, Domination in Perforated and Recursive Graphs, 2026. https://doi.org/10.5281/zenodo.25027697
-- J. Su, J. Allagan, S. Gao, O. Malomo, W. Gao and E. Eyob, Dominion on Grids, Mathematics 12 (2024), 3408. https://doi.org/10.3390/math12213408
-- T. Kotek, J. Preen, F. Simon, P. Tittmann and M. Trinks, Recurrence relations and splitting formulas for the domination polynomial, Electron. J. Combin. 19(3) (2012), P47. https://arxiv.org/abs/1206.5926
-- S. Almagor, I. Jecker, F. Mazowiecki, L. Orlikowski, D. Purser and H. Sinclair-Banks, Representing One Letter Weighted Automata over the Tropical Semiring, LIPIcs 391 (CONCUR 2026), 10:1–10:20. https://doi.org/10.4230/LIPIcs.CONCUR.2026.10
-- T. Bakhodirkhodzhaev, Counting minimum dominating sets in perforated grids derived from the Sierpinski carpet graph, version 1.1, 2026. https://doi.org/10.5281/zenodo.24774415
-- S. Mertens, Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph, J. Integer Seq. 27 (2024). https://arxiv.org/abs/2408.08053
-- E. Carta-Gerardino and P. Babaali, Weighted Automata and Recurrence Equations for Regular Languages, 2010. https://arxiv.org/abs/1007.1045
+- T. Bakhodirkhodzhaev, Domination and Enumeration in Perforated Block Grids, 2026. [DOI](https://doi.org/10.5281/zenodo.24794960)
+- T. Bakhodirkhodzhaev, Domination in Perforated and Recursive Graphs, 2026. [DOI](https://doi.org/10.5281/zenodo.25027697)
+- J. Su, J. Allagan, S. Gao, O. Malomo, W. Gao and E. Eyob, Dominion on Grids, Mathematics 12 (2024), 3408. [DOI](https://doi.org/10.3390/math12213408)
+- T. Kotek, J. Preen, F. Simon, P. Tittmann and M. Trinks, Recurrence relations and splitting formulas for the domination polynomial, Electron. J. Combin. 19(3) (2012), P47. [Article](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i3p47), [arXiv](https://arxiv.org/abs/1206.5926)
+- S. Almagor, I. Jecker, F. Mazowiecki, L. Orlikowski, D. Purser and H. Sinclair-Banks, Representing One Letter Weighted Automata over the Tropical Semiring, LIPIcs 391 (CONCUR 2026), 10:1–10:20. [DOI](https://doi.org/10.4230/LIPIcs.CONCUR.2026.10)
+- T. Bakhodirkhodzhaev, Counting minimum dominating sets in perforated grids derived from the Sierpinski carpet graph, version 1.1, 2026. [DOI](https://doi.org/10.5281/zenodo.24774415)
+- S. Mertens, Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph, J. Integer Seq. 27 (2024). [arXiv](https://arxiv.org/abs/2408.08053)
+- E. Carta-Gerardino and P. Babaali, Weighted Automata and Recurrence Equations for Regular Languages, 2010. [arXiv](https://arxiv.org/abs/1007.1045)
 
 **Keywords:** domination, independent domination, regular language, rational generating function, periodic mask.
 
