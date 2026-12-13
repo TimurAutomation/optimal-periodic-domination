@@ -1,0 +1,59 @@
+{
+  "unified": {
+    "title": "Optimal Domination in Periodically Perforated Graphs",
+    "version": "1.0.1",
+    "doi": "10.5281/zenodo.25152206",
+    "authors": [
+      {
+        "name": "Timur Bakhodirkhodzhaev",
+        "orcid": "0009-0009-0068-8582"
+      }
+    ],
+    "language": "en",
+    "abstract": "We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently, their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.",
+    "keywords": [
+      "domination",
+      "independent domination",
+      "regular language",
+      "rational generating function",
+      "periodic mask"
+    ],
+    "msc": [
+      "05C69",
+      "05A15",
+      "68Q45"
+    ],
+    "msc2020": [
+      "05C69",
+      "05A15",
+      "68Q45"
+    ],
+    "rights": {
+      "article": "CC-BY-4.0",
+      "original_software": "Apache-2.0"
+    },
+    "first_publication_date": "2026-12-12",
+    "revision_date": "2026-12-13",
+    "manuscript_revision_date": "2026-12-13",
+    "localized_metadata": {
+      "en": {
+        "title": "Optimal Domination in Periodically Perforated Graphs",
+        "abstract": "We show that for a finite integral-weighted directed multigraph the edge language of minimum-weight accepting walks, with the length fixed, is effectively regular. Applied to dominating and independent dominating sets in fixed-width perforated strips, this gives exact rational generating functions for the numbers of optima and an effective residue-wise classification of their growth. For framed masks obtained by repeating a fixed motif between fixed boundary words, a bounded-edit argument forces a common affine slope across all length residues for each domination number. Consequently, their difference is eventually periodic or grows linearly with bounded periodic fluctuation, and the lengths giving equality are effectively ultimately periodic. At coarse width four we obtain the all-length ordinary optimum-count generating function and its exponential rate; the independent count has the previously established eventual constant 4608.",
+        "keywords": [
+          "domination",
+          "independent domination",
+          "regular language",
+          "rational generating function",
+          "periodic mask"
+        ]
+      }
+    },
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/optimal-periodic-domination/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/optimal-periodic-domination/Article.en.pdf"
+      }
+    },
+    "pages": 6
+  }
+}

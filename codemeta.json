@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Optimal Domination in Periodically Perforated Graphs — supporting code",
   "description": "Exact finite computation and certificate reproduction for the accompanying mathematical article.",
-  "version": "1",
+  "version": "1.0.1",
   "author": [
     {
       "@type": "Person",
@@ -19,7 +19,7 @@
   "referencePublication": {
     "@type": "ScholarlyArticle",
     "name": "Optimal Domination in Periodically Perforated Graphs",
-    "identifier": "10.5281/zenodo.25116636"
+    "identifier": "10.5281/zenodo.25152206"
   },
   "softwareRequirements": [
     "Python 3.10+",

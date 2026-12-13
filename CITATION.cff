@@ -6,7 +6,7 @@ authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
     orcid: https://orcid.org/0009-0009-0068-8582
-version: "1"
+version: "1.0.1"
 license: Apache-2.0
 keywords:
   - "domination"
@@ -37,5 +37,5 @@ preferred-citation:
       given-names: Timur
       orcid: https://orcid.org/0009-0009-0068-8582
   year: 2026
-  doi: 10.5281/zenodo.25116636
-  url: https://doi.org/10.5281/zenodo.25116636
+  doi: 10.5281/zenodo.25152206
+  url: https://doi.org/10.5281/zenodo.25152206

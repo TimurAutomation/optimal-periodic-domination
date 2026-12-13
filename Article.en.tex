@@ -17,7 +17,7 @@
 \raggedbottom
 \title{Optimal Domination in Periodically Perforated Graphs}
 \author{Timur Bakhodirkhodzhaev}
-\date{}
+\date{13 December 2026}
 \hypersetup{pdftitle={Optimal Domination in Periodically Perforated Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
 \DeclareMathSizes{11}{11}{8}{8}
 \renewenvironment{abstract}{%
@@ -31,9 +31,7 @@
 \vspace{2mm}
 {\normalsize Timur Bakhodirkhodzhaev\par}
 \vspace{1mm}
-{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
-\vspace{1mm}
-{\small\href{https://doi.org/10.5281/zenodo.25116636}{\underline{DOI}}\par}
+{\small\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.25152206}{\underline{DOI}}\par}
 \end{center}
 \vspace{1mm}
 \begin{abstract}
@@ -47,7 +45,7 @@ For a finite simple graph \(G\), a dominating set meets every closed neighborhoo
 
 A finite coarse mask \(H\) is a subset of a rectangular integer grid. Each retained cell \((x,y)\) represents the eight vertices \((3x+a,3y+b)\), \(0\le a,b\le2\), excluding \(a=b=1\). Edges join fine vertices at Manhattan distance one. A framed mask retains every coarse cell on the outer rectangular boundary. The full rectangular mask of width \(w\) and height \(h\) gives the perforated strip considered below.
 
-The earlier work \cite{block} establishes finite-mask row transfer and several exact rectangle and gap results. The fixed-corner Hall matching reduction in \cite{recursive} concerns finite-mask cardinalities. Neither result alone gives an all-length optimum-count language. Related enumeration of minimum dominating sets on ordinary grids is developed in \cite{su}; the polynomial splitting method of \cite{kotek} concerns finite graph separators. Our contribution is the combination of length-specific optimal-word recognition, count-preserving perforated-strip transfer, and a bounded-edit argument for periodic interiors. We do not claim priority for standard regular-language or Perron--Frobenius ingredients.
+Bakhodirkhodzhaev~\cite{block} establishes finite-mask row transfer and exact rectangle and gap results; the earlier enumeration manuscript~\cite{countbaseline} establishes stabilization at narrow widths and the width-four independent count. The fixed-corner Hall matching reduction of Bakhodirkhodzhaev~\cite{recursive} concerns finite-mask cardinalities. Neither finite-mask method alone gives an all-length optimum-count language. Su et al.~\cite{su} study minimum dominating sets on ordinary grids. Mertens~\cite{mertens} computes domination polynomials on ordinary grids and related graph families: their lowest nonzero coefficient counts minimum dominating sets of a fixed graph, whereas the present problem concerns the count sequence as the strip length varies. Kotek et al.~\cite{kotek} give polynomial splitting formulas for finite graph separators. Our contribution is the combination of length-specific optimal-word recognition, count-preserving perforated-strip transfer, and a bounded-edit argument for periodic interiors. We do not claim priority for standard regular-language or Perron--Frobenius ingredients.
 
 \clearpage
 \section{Regular languages of optimal strip configurations}
@@ -57,7 +55,7 @@ The row transfer for a perforated grid is an exact algorithm for a
 specified finite mask. We next study the entire sequence of optimum
 counts at fixed coarse width as the strip height varies. For unary tropical weighted automata, the value-level normal form of Almagor et al.~\cite{unary} is closely related to the eventual affine minimum used here. That value representation does not by itself identify or count the minimizing edge-words. The method
 applies to ordinary and independent domination with the same
-geometry, but their edge sets and counts are kept separate.
+geometry, but their edge sets and counts are kept separate. The standard counting of regular-language words by linear recurrences is treated by Carta-Gerardino and Babaali~\cite{regularcount}; we first identify the length-optimal language itself.
 
 \begin{theorem}\label{thm:regular-optimal-language}
 Let \(D\) be a finite directed multigraph with distinguished edges,
@@ -234,8 +232,7 @@ gives
 \[
  \frac{1+17z+142z^2-152z^3+12z^4-8z^5+3940z^6+656z^7}{1-z}.
 \]
-The eventual constant 4608 from height seven is the known
-width-four result; here the all-length rational function and
+The eventual constant 4608 from height seven is the width-four result of Bakhodirkhodzhaev~\cite{countbaseline}; here the all-length rational function and
 uniform language method supply the extension rather than a new
 claim for that same stabilized count.
 
@@ -285,12 +282,14 @@ The framed-mask lower bound in \cite{block} gives nonnegative defects, hence \(\
 The fixed-width statements are uniform effective constructions, not closed formulas for the growth class as a function of width. The periodic theorem requires a fixed motif and fixed boundary words, not arbitrary aperiodic masks or growing width. The previously published Hall criterion and Menger theorem are not repeated. The finite width-four computation depends on the full-state recurrence check, not just its printed coefficients. The accompanying reproducibility material contains the geometric verifier and its two finite vector-recurrence certificates. A separate exact polynomial check derives the displayed rational functions from the certified scalar projection. No full machine verification of the new composite article is claimed.
 
 This work was carried out with substantial assistance from GPT-6.2.
-\clearpage
 \begin{thebibliography}{9}
-\bibitem{block} T. Bakhodirkhodzhaev, \emph{Domination and Enumeration in Perforated Block Grids}, 2026. \href{https://doi.org/10.5281/zenodo.24794960}{DOI}.
-\bibitem{recursive} T. Bakhodirkhodzhaev, \emph{Domination in Perforated and Recursive Graphs}, 2026. \href{https://doi.org/10.5281/zenodo.25027697}{DOI}.
-\bibitem{su} J. Su, J. Allagan, S. Gao, O. Malomo, W. Gao and E. Eyob, Dominion on Grids, \emph{Mathematics} 12 (2024), 3408. \href{https://doi.org/10.3390/math12213408}{DOI}.
-\bibitem{kotek} T. Kotek, J. Preen, F. Simon, P. Tittmann and M. Trinks, \emph{Recurrence relations and splitting formulas for the domination polynomial}, Electron. J. Combin. 19(3) (2012), P47. \href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i3p47}{Article}.
-\bibitem{unary} S. Almagor, I. Jecker, F. Mazowiecki, L. Orlikowski, D. Purser and H. Sinclair-Banks, Representing One Letter Weighted Automata over the Tropical Semiring, LIPIcs 391 (CONCUR 2026), 10:1--10:20. \href{https://doi.org/10.4230/LIPIcs.CONCUR.2026.10}{DOI}.
+\bibitem{block} T. Bakhodirkhodzhaev, \emph{Domination and Enumeration in Perforated Block Grids}, 2026. \href{https://doi.org/10.5281/zenodo.24794960}{\underline{DOI}}.
+\bibitem{recursive} T. Bakhodirkhodzhaev, \emph{Domination in Perforated and Recursive Graphs}, 2026. \href{https://doi.org/10.5281/zenodo.25027697}{\underline{DOI}}.
+\bibitem{su} J. Su, J. Allagan, S. Gao, O. Malomo, W. Gao and E. Eyob, Dominion on Grids, \emph{Mathematics} 12 (2024), 3408. \href{https://doi.org/10.3390/math12213408}{\underline{DOI}}.
+\bibitem{kotek} T. Kotek, J. Preen, F. Simon, P. Tittmann and M. Trinks, \emph{Recurrence relations and splitting formulas for the domination polynomial}, Electron. J. Combin. 19(3) (2012), P47. \href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i3p47}{\underline{Article}}, \href{https://arxiv.org/abs/1206.5926}{\underline{arXiv}}.
+\bibitem{unary} S. Almagor, I. Jecker, F. Mazowiecki, L. Orlikowski, D. Purser and H. Sinclair-Banks, Representing One Letter Weighted Automata over the Tropical Semiring, LIPIcs 391 (CONCUR 2026), 10:1--10:20. \href{https://doi.org/10.4230/LIPIcs.CONCUR.2026.10}{\underline{DOI}}.
+\bibitem{countbaseline} T. Bakhodirkhodzhaev, \emph{Counting minimum dominating sets in perforated grids derived from the Sierpinski carpet graph}, version 1.1, 2026. \href{https://doi.org/10.5281/zenodo.24774415}{\underline{DOI}}.
+\bibitem{mertens} S. Mertens, \emph{Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph}, J. Integer Seq. 27 (2024). \href{https://arxiv.org/abs/2408.08053}{\underline{arXiv}}.
+\bibitem{regularcount} E. Carta-Gerardino and P. Babaali, \emph{Weighted Automata and Recurrence Equations for Regular Languages}, 2010. \href{https://arxiv.org/abs/1007.1045}{\underline{arXiv}}.
 \end{thebibliography}
 \end{document}
