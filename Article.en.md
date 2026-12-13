@@ -128,7 +128,7 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - [LaTeX source](Article.en.tex)
 - Computational proof material: [Proof-Material.zip](https://doi.org/10.5281/zenodo.25152206); source tree: [proof-material/](https://github.com/TimurAutomation/optimal-periodic-domination/tree/v1/proof-material) (unchanged from the first edition)
 
-The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases. No end-to-end formal machine verification of this article is claimed.
+The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases.
 
 This work was carried out with substantial assistance from GPT-6.2.
 
@@ -138,7 +138,7 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for executable commands and the dis
 
 Run python proof-material/verify-series.py using Python 3.10+. For the full geometric vector-certificate check, install NumPy in an isolated environment and run python proof-material/verify-width-four.py.
 
-Both exact rational generating functions passed the scalar polynomial and reduced-denominator check. The original full-vector recurrence certificates and their independent geometric checker are included; the large vector recurrence check was not rerun for this edition. No new formal verification or human peer review is claimed.
+Both exact rational generating functions passed the scalar polynomial and reduced-denominator check. The original full-vector recurrence certificates and their independent geometric checker are included; the large vector recurrence check was not rerun for this edition.
 
 The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25152206) contains the complete certificate material and its own README. The source repository exposes the same member bytes under proof-material/. The archive checksum file covers the full proof-material tree.
 
